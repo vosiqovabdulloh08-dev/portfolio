@@ -18,3 +18,5 @@ Scroll and the boards come together from separate pieces. Click a picture to see
 ## Built with
 
 React, Vite, GSAP, Lenis, React Bits
+
+The source code is in the [source branch](https://github.com/vosiqovabdulloh08-dev/portfolio/tree/source).
