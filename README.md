@@ -4,7 +4,7 @@ My personal website: everything I have made, on one page. Each project gets its 
 
 **Live site:** https://vosiqovabdulloh08-dev.github.io/portfolio/
 
-![Anaconda, one of my websites](w/anaconda-b.webp)
+[![The first screen: a wall of pictures from all my projects](preview.jpg)](https://vosiqovabdulloh08-dev.github.io/portfolio/)
 
 ## What is on it
 
