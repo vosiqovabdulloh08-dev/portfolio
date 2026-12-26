@@ -12,7 +12,7 @@ My personal website: the games and sites I have made, all on one page.
 - **3 websites:** [House with an aivan](https://vosiqovabdulloh08-dev.github.io/house-with-an-aivan/), a 3D house you can walk through, Rakurs, a 3D cinema site, and Abdulloh's Room, a portfolio in the shape of a room
 - **2 hackathon projects:** Neuro Racers and Algo Arena
 
-Pick a picture on the first screen and the whole page changes to that project's colour. The site itself is in Russian and works on phones and computers.
+Pick a picture on the first screen and the whole page changes to that project's colour. The site is in English and works on phones and computers.
 
 ## Built with
 
